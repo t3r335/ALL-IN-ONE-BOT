@@ -1,0 +1,34 @@
+{
+    "token": "",
+    "language": "ar",
+    "prefix": "!",
+    "mongodbUri": "mongodb+srv://codex-us2:codex-us2@codex-us2.62zm1.mongodb.net/?retryWrites=true&w=majority&appName=codex-us2",
+    "developer": {
+        "name": "CodeX team",
+        "tag": "dev by CodeX team",
+        "footer": "dev by CodeX team"
+    },
+    "excessCommands": {
+        "utility": true,
+        "other": true,
+        "hentai": true,
+        "troll": true,
+        "economy" : true
+    },
+    "categories": {
+        "media": false,
+        "basic": true,
+        "utility": true,
+        "moderation": true,
+        "core" :true,
+        "lavalink": true,
+        "fun": true,
+        "distube": true,
+        "setups": true
+    },
+    "disabledCommands": {
+        "hentai": true,
+        "troll": true,
+        "economy": false
+    }
+}
